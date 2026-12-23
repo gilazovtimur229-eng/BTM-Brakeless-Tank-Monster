@@ -1,0 +1,9 @@
+{
+  "name": "btm-optimizer",
+  "version": "1.0.0",
+  "description": "BTM: Brakeless Tank Monster — high-momentum sign-based neural network optimizer for TensorFlow.js",
+  "main": "btm.js",
+  "keywords": ["optimizer", "tensorflowjs", "machine-learning", "deep-learning", "lion", "btm"],
+  "author": "gilazovtimur229-eng",
+  "license": "MIT"
+}
