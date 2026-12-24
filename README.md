@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="banner.png" alt="BTM: Brakeless Tank Monster" width="100%">
+</p>
+
 # BTM: Brakeless Tank Monster
 
 **BTM (Brakeless Tank Monster)** is a high-momentum sign-based neural network optimizer available for both **Python (PyTorch)** and **JavaScript / HTML (TensorFlow.js)**.
